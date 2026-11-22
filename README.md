@@ -321,11 +321,18 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📝 Citation
 
 ```bibtex
-@article{chen2026tcssa,
-  title={TC-SSA: Token Compression via Semantic Slot Aggregation for Gigapixel Pathology Reasoning},
+@inproceedings{chen2026tcssa,
   author={Chen, Zhuo and Yang, Xiaoyu and Xu, Lijian},
-  journal={arXiv preprint arXiv:2603.01143},
-  year={2026}
+  title={{TC-SSA}: Token Compression via Semantic Slot Aggregation for Gigapixel Pathology Reasoning},
+  booktitle={Medical Image Computing and Computer Assisted Intervention -- MICCAI 2026},
+  series={Lecture Notes in Computer Science},
+  volume={16878},
+  pages={612--621},
+  publisher={Springer},
+  address={Cham},
+  year={2027},
+  doi={10.1007/978-3-032-38059-3_58},
+  url={https://doi.org/10.1007/978-3-032-38059-3_58}
 }
 ```
 
