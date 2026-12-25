@@ -220,10 +220,12 @@ pip install -r requirements.txt
 **MIL Classification:**
 ```bash
 python tools/train.py \
-    --dataset tcga-brca \
+    --train_csv data/nsclc/train.csv \
+    --features_dir data/CPathPatchFeature/nsclc/uni/pt_files \
+    --feature_dim 1024 \
     --num_slots 32 \
     --aux_loss_weight 0.1 \
-    --epochs 100
+    --num_epochs 100
 ```
 
 **SlideChat VQA (Stage 1 - Projector Alignment):**
@@ -252,6 +254,7 @@ torchrun --nproc_per_node=4 vqa/tools/train_slidechat_stage2.py \
     --num_epochs 3 \
     --lr 2e-4 \
     --lora_r 16 \
+    --visual_dim 512 \
     --moe_num_slots 32
 ```
 
