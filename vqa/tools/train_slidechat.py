@@ -273,7 +273,8 @@ def main():
 
     # Initialize swanlab
     if rank == 0 and not args.no_wandb:
-        swanlab.login(api_key="0A0DTrg0HCj4yuKPe85VI")
+        # Authenticate via the SWANLAB_API_KEY environment variable when configured.
+        swanlab.login()
         swanlab.init(
             project="Slidechat",
             workspace="Ozzy",
