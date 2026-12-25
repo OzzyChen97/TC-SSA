@@ -16,6 +16,13 @@ Official PyTorch implementation of **TC-SSA**, a learnable token-budgeting mecha
 <sup>2</sup> University of Nottingham Ningbo China, FoSE, Ningbo, Zhejiang, China  
 <sup>*</sup> Corresponding author: [xulijian@suat-sz.edu.cn](mailto:xulijian@suat-sz.edu.cn)
 
+## Related open-source follow-up
+
+[PathSleuth](https://github.com/OzzyChen97/PathSleuth) is a follow-up project that uses a matched **TC-SSA-8** checkpoint to study whether compressed visual evidence reaches the answer. TC-SSA provides the semantic-slot compression baseline; PathSleuth adds visual-evidence tracing and paired counterfactual evaluation. Their reported numbers should be compared only when the SlideChat release, benchmark CSV, checkpoint and patient/slide manifest are matched.
+
+- [PathSleuth paper](https://arxiv.org/pdf/2611.39487v1)
+- [PathSleuth project note](https://orangeblog.top/posts/pathsleuth/)
+
 ---
 
 ## 🎯 Abstract
